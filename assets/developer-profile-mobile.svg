@@ -2,48 +2,56 @@
 <title id="profile-title">ddongsta · Developer profile</title>
 <desc id="profile-desc">Interests: operating systems, databases, hardware. Languages studied: Python, C, C++, Shell, Java. Frontend: HTML, CSS, JavaScript.</desc>
 <style>
-text {font-family:Arial,Helvetica,sans-serif;fill:#eaf2ee}
-.name {font:italic 44px Georgia,"Times New Roman",serif}
-.label {font:600 11px Arial,Helvetica,sans-serif;letter-spacing:2px;fill:#aec7ca}
-.handle {font:13px Consolas,"Liberation Mono",monospace;fill:#b3c5cb}
+text {font-family:Arial,Helvetica,sans-serif;fill:#f5f4ef}
+.name {font:italic 44px Georgia,"Times New Roman",serif;fill:#fff2ef}
+.label {font:600 11px Arial,Helvetica,sans-serif;letter-spacing:2px;fill:#a8d1dd}
+.handle {font:13px Consolas,"Liberation Mono",monospace;fill:#bdccd7}
 .topic {font-size:19px}
 .tag {font-size:15px;font-weight:600}
+.chip-python {fill:#102b3b;stroke:#375d70}
+.chip-c      {fill:#27263e;stroke:#535581}
+.chip-cpp    {fill:#302339;stroke:#68456b}
+.chip-shell  {fill:#16352e;stroke:#3a6454}
+.chip-java   {fill:#362820;stroke:#745240}
+.chip-html   {fill:#40242b;stroke:#84505a}
+.chip-css    {fill:#172e46;stroke:#416886}
+.chip-js     {fill:#39301b;stroke:#76663c}
 </style>
-<defs><linearGradient id="night" x2="1" y2=".48"><stop stop-color="#07141d"/><stop offset="1" stop-color="#10262d"/></linearGradient></defs>
-<rect x=".5" y=".5" width="379" height="422" rx="12" fill="url(#night)" stroke="#29434c"/>
-<g transform="translate(256 11) scale(.59)" stroke="#668b8b" opacity=".32" fill="none" stroke-width="1.1">
+<defs><linearGradient id="night" x2="1" y2=".48"><stop stop-color="#08121f"/><stop offset="1" stop-color="#1b1929"/></linearGradient></defs>
+<rect x=".5" y=".5" width="379" height="422" rx="12" fill="url(#night)" stroke="#374358"/>
+<g transform="translate(256 11) scale(.59)" stroke="#81b9cc" opacity=".32" fill="none" stroke-width="1.1">
 <rect x="1" y="1" width="169" height="83" rx="2"/><path d="M85 1v83M1 21h25v43H1m169-43h-25v43h25M1 31h10v23H1m169-23h-10v23h10"/>
-<circle cx="85" cy="42" r="13"/><circle cx="85" cy="42" r="1.7" fill="#90a99d"/>
-<path d="M111 56q12-25 33-19" stroke="#d3eba4" stroke-dasharray="3 3"/><circle cx="111" cy="56" r="3" fill="#c7e69c" stroke="none"/>
+<circle cx="85" cy="42" r="13"/><circle cx="85" cy="42" r="1.7" fill="#9fcdda"/>
+<path d="M111 56q12-25 33-19" stroke="#fb9399" stroke-dasharray="3 3"/><circle cx="111" cy="56" r="3" fill="#ff9ea1" stroke="none"/>
 </g>
-<text x="23" y="29" class="label">DEVELOPER PROFILE</text>
+<text x="23" y="29" class="label" style="fill:#ff9ca0">DEVELOPER PROFILE</text>
 <text x="22" y="70" class="name">ddongsta</text>
 <text x="23" y="95" class="handle">@jdonghyeon462-cloud</text>
-<path d="M23 112H357" stroke="#34505a"/>
+<path d="M23 112H357" stroke="#3b475a"/>
 <text x="23" y="138" class="label">INTERESTS</text>
-<g transform="translate(23 150)" fill="none" stroke="#b9d981" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="0" y="1" width="18" height="13" rx="2"/><path d="M3 5h12M5 17h8m-4-3v3"/></g>
+<g transform="translate(23 150)" fill="none" stroke="#a8dce8" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="0" y="1" width="18" height="13" rx="2"/><path d="M3 5h12M5 17h8m-4-3v3"/></g>
 <text x="55" y="165" class="topic">Operating systems</text>
-<g transform="translate(23 182)" fill="none" stroke="#b9d981" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="9" cy="4" rx="8" ry="3"/><path d="M1 4v10c0 4 16 4 16 0V4M1 9c0 4 16 4 16 0"/></g>
+<g transform="translate(23 182)" fill="none" stroke="#a8dce8" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="9" cy="4" rx="8" ry="3"/><path d="M1 4v10c0 4 16 4 16 0V4M1 9c0 4 16 4 16 0"/></g>
 <text x="55" y="197" class="topic">Databases</text>
-<g transform="translate(23 214)" fill="none" stroke="#b9d981" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="13" height="13" rx="2"/><rect x="7" y="7" width="5" height="5"/><path d="M6 0v3m6-3v3m-6 13v3m6-3v3M0 6h3m-3 6h3m13-6h3m-3 6h3"/></g>
+<g transform="translate(23 214)" fill="none" stroke="#a8dce8" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="13" height="13" rx="2"/><rect x="7" y="7" width="5" height="5"/><path d="M6 0v3m6-3v3m-6 13v3m6-3v3M0 6h3m-3 6h3m13-6h3m-3 6h3"/></g>
 <text x="55" y="229" class="topic">Hardware</text>
-<path d="M23 250H357" stroke="#34505a"/>
+<path d="M23 250H357" stroke="#3b475a"/>
 <text x="23" y="274" class="label">LANGUAGES</text>
-<rect x="23" y="286" width="68" height="31" rx="7" fill="#132831" stroke="#38515a"/>
+<rect x="23" y="286" width="68" height="31" rx="7" class="chip-python"/>
 <text x="57" y="306.5" text-anchor="middle" class="tag">Python</text>
-<rect x="98" y="286" width="36" height="31" rx="7" fill="#132831" stroke="#38515a"/>
+<rect x="98" y="286" width="36" height="31" rx="7" class="chip-c"/>
 <text x="116" y="306.5" text-anchor="middle" class="tag">C</text>
-<rect x="141" y="286" width="51" height="31" rx="7" fill="#132831" stroke="#38515a"/>
+<rect x="141" y="286" width="51" height="31" rx="7" class="chip-cpp"/>
 <text x="166.5" y="306.5" text-anchor="middle" class="tag">C++</text>
-<rect x="199" y="286" width="56" height="31" rx="7" fill="#132831" stroke="#38515a"/>
+<rect x="199" y="286" width="56" height="31" rx="7" class="chip-shell"/>
 <text x="227" y="306.5" text-anchor="middle" class="tag">Shell</text>
-<rect x="262" y="286" width="52" height="31" rx="7" fill="#132831" stroke="#38515a"/>
+<rect x="262" y="286" width="52" height="31" rx="7" class="chip-java"/>
 <text x="288" y="306.5" text-anchor="middle" class="tag">Java</text>
 <text x="23" y="350" class="label">FRONTEND</text>
-<rect x="23" y="362" width="63" height="31" rx="7" fill="#132831" stroke="#38515a"/>
+<rect x="23" y="362" width="63" height="31" rx="7" class="chip-html"/>
 <text x="54.5" y="382.5" text-anchor="middle" class="tag">HTML</text>
-<rect x="93" y="362" width="50" height="31" rx="7" fill="#132831" stroke="#38515a"/>
+<rect x="93" y="362" width="50" height="31" rx="7" class="chip-css"/>
 <text x="118" y="382.5" text-anchor="middle" class="tag">CSS</text>
-<rect x="150" y="362" width="89" height="31" rx="7" fill="#132831" stroke="#38515a"/>
+<rect x="150" y="362" width="89" height="31" rx="7" class="chip-js"/>
 <text x="194.5" y="382.5" text-anchor="middle" class="tag">JavaScript</text>
 </svg>
