@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="./assets/neuer-goal.svg" width="100%" alt="Manuel Neuer’s Goal. Three saves repeat as FC Bayern Munich crest flags wave amid red flare smoke. Born 27 March 1986. At FC Bayern Munich since 2011. FIFA World Cup winner in 2014 and UEFA Champions League winner in 2013 and 2020." />
+  <img src="./assets/neuer-goal.svg" width="100%" alt="Manuel Neuer’s Goal. Neuer dives to make three saves while Bayern supporters wave club flags from the terraces and red smoke drifts around the stadium. Born 27 March 1986. At FC Bayern Munich since 2011. FIFA World Cup winner in 2014 and UEFA Champions League winner in 2013 and 2020." />
 </p>
 
 <picture>
   <source media="(max-width: 640px)" srcset="./assets/consistency-mobile.svg" />
-  <img src="./assets/consistency.svg" width="100%" alt="The Power of Consistency. A dark Bayern Munich crest frames the story of CPU Scheduling Lab, from V1 to V6." />
+  <img src="./assets/consistency.svg" width="100%" alt="The Power of Consistency. Light catches a raised Bayern Munich crest beside the story of CPU Scheduling Lab, from V1 to V6." />
 </picture>
 
 <picture>
