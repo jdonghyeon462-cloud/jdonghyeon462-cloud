@@ -21,6 +21,24 @@
     @media (prefers-reduced-motion: reduce) {
       .storage-pulse, .request-pulse { animation: none }
     }
+    .rail-sweep {
+      opacity: 0;
+      animation: rail-glow 10.4s linear var(--rail-phase) infinite;
+    }
+    .rail-sweep path {
+      animation: rail-lap 10.4s linear var(--rail-phase) infinite;
+    }
+    @keyframes rail-glow {
+      0%, 74%, 100% { opacity: 0 }
+      4%, 65% { opacity: 1 }
+    }
+    @keyframes rail-lap {
+      0% { stroke-dashoffset: var(--rail-start) }
+      65%, 100% { stroke-dashoffset: var(--rail-end) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .rail-sweep, .rail-sweep path { animation: none }
+    }
   </style>
   <defs>
     <linearGradient id="pitch" x2="1" y2="0">
@@ -34,6 +52,11 @@
     </linearGradient>
   </defs>
   <rect x=".5" y=".5" width="859" height="117" rx="15" fill="url(#pitch)" stroke="#594A6F"/>
+  <g class="rail-sweep" style="--rail-phase:-7.8s" fill="none" stroke-linecap="round" aria-hidden="true">
+    <path d="M17 2H843A15 15 0 0 1 858 17V101A15 15 0 0 1 843 116H17A15 15 0 0 1 2 101V17A15 15 0 0 1 17 2Z" pathLength="100" stroke="#C9AEF2" stroke-width="4.2" stroke-opacity=".26" stroke-dasharray="9.4 90.6" style="--rail-start:0;--rail-end:-100"/>
+    <path d="M17 2H843A15 15 0 0 1 858 17V101A15 15 0 0 1 843 116H17A15 15 0 0 1 2 101V17A15 15 0 0 1 17 2Z" pathLength="100" stroke="#C9AEF2" stroke-width="2.9" stroke-opacity=".58" stroke-dasharray="4.4 95.6" style="--rail-start:-5;--rail-end:-105"/>
+    <path d="M17 2H843A15 15 0 0 1 858 17V101A15 15 0 0 1 843 116H17A15 15 0 0 1 2 101V17A15 15 0 0 1 17 2Z" pathLength="100" stroke="#F0DEF9" stroke-width="2.1" stroke-opacity=".96" stroke-dasharray="1.35 98.65" style="--rail-start:-7.7;--rail-end:-107.7"/>
+  </g>
   <path d="M39 33v52" stroke="#D7C5F6" stroke-width="2" stroke-linecap="round"/>
   <text x="58" y="55" fill="#F7F3FA" font-family="Georgia, Times New Roman, serif" font-size="35">PC CHECK</text>
   <text x="60" y="83" fill="#D0C5DA" font-family="Segoe UI, Arial, sans-serif" font-size="20">PC compatibility · MySQL · <tspan fill="#EAD4FC" font-weight="600">Private</tspan></text>

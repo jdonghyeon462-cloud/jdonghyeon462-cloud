@@ -3,8 +3,8 @@
 </p>
 
 <picture>
-  <source media="(max-width: 640px)" srcset="./assets/consistency-mobile.png" />
-  <img src="./assets/consistency.png" width="100%" alt="The Power of Consistency. CPU Scheduling Lab, V1 to V6. From execution order to comparing scheduler performance. Neuer dives beside a dark Bayern Munich crest." />
+  <source media="(max-width: 640px)" srcset="./assets/consistency-mobile.svg" />
+  <img src="./assets/consistency.svg" width="100%" alt="The Power of Consistency. A dark Bayern Munich crest frames the story of CPU Scheduling Lab, from V1 to V6." />
 </picture>
 
 <picture>
