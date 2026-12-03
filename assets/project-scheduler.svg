@@ -1,6 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="860" height="118" viewBox="0 0 860 118" role="img" aria-labelledby="title description">
   <title id="title">CPU Scheduling Lab</title>
   <desc id="description">C11 scheduling algorithms with an illustrative CPU timeline.</desc>
+  <style>
+    .lane-flare {
+      opacity: 0;
+      animation: lane-highlight 5.6s ease-in-out var(--delay, 0s) infinite;
+    }
+    @keyframes lane-highlight {
+      0%, 26%, 100% { opacity: 0 }
+      9% { opacity: .9 }
+      17% { opacity: .53 }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .lane-flare { animation: none }
+    }
+  </style>
   <defs>
     <linearGradient id="pitch" x2="1" y2="0">
       <stop stop-color="#08121F"/>
@@ -25,6 +39,13 @@
       <rect x="600" y="54" width="43" height="10" rx="4" fill="#B8677E"/>
       <rect x="718" y="54" width="19" height="10" rx="4" fill="#B8677E"/>
       <rect x="645" y="78" width="21" height="10" rx="4" fill="#E28DA0"/>
+    </g>
+    <g fill="#FFE1DD">
+      <rect class="lane-flare" x="539" y="30" width="59" height="10" rx="4"/>
+      <rect class="lane-flare" x="600" y="54" width="43" height="10" rx="4" style="--delay:.58s"/>
+      <rect class="lane-flare" x="645" y="78" width="21" height="10" rx="4" style="--delay:1.12s"/>
+      <rect class="lane-flare" x="668" y="30" width="48" height="10" rx="4" style="--delay:1.67s"/>
+      <rect class="lane-flare" x="718" y="54" width="19" height="10" rx="4" style="--delay:2.21s"/>
     </g>
     <path d="M779 35v48" stroke="#6B4A5D"/>
     <path d="M802 59h16m-6-6 6 6-6 6" fill="none" stroke="#FFB0AE" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
