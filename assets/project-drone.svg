@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="118" viewBox="0 0 860 118" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="138" viewBox="0 0 860 138" role="img" aria-labelledby="title description">
   <title id="title">Drone Team Project</title>
-  <desc id="description">A C data structures project, illustrated by a linked list.</desc>
+  <desc id="description">A C data structures project, illustrated by a linked list. 연결 리스트와 스택을 활용한 C 팀 프로젝트입니다.</desc>
   <style>
     .node-pulse {
       opacity: 0;
@@ -42,21 +42,22 @@
   </style>
   <defs>
     <linearGradient id="pitch" x2="1" y2="0">
-      <stop stop-color="#08121F"/>
-      <stop offset=".58" stop-color="#112029"/>
-      <stop offset="1" stop-color="#173932"/>
+      <stop stop-color="#0A1320"/>
+      <stop offset=".6" stop-color="#101B2A"/>
+      <stop offset="1" stop-color="#152131"/>
     </linearGradient>
   </defs>
-  <rect x=".5" y=".5" width="859" height="117" rx="15" fill="url(#pitch)" stroke="#3D645B"/>
+  <rect x=".5" y=".5" width="859" height="137" rx="15" fill="url(#pitch)" stroke="#344153"/>
   <g class="rail-sweep" style="--rail-phase:-5.2s" fill="none" stroke-linecap="round" aria-hidden="true">
-    <path d="M17 2H843A15 15 0 0 1 858 17V101A15 15 0 0 1 843 116H17A15 15 0 0 1 2 101V17A15 15 0 0 1 17 2Z" pathLength="100" stroke="#9DE7C9" stroke-width="4.2" stroke-opacity=".26" stroke-dasharray="9.4 90.6" style="--rail-start:0;--rail-end:-100"/>
-    <path d="M17 2H843A15 15 0 0 1 858 17V101A15 15 0 0 1 843 116H17A15 15 0 0 1 2 101V17A15 15 0 0 1 17 2Z" pathLength="100" stroke="#9DE7C9" stroke-width="2.9" stroke-opacity=".58" stroke-dasharray="4.4 95.6" style="--rail-start:-5;--rail-end:-105"/>
-    <path d="M17 2H843A15 15 0 0 1 858 17V101A15 15 0 0 1 843 116H17A15 15 0 0 1 2 101V17A15 15 0 0 1 17 2Z" pathLength="100" stroke="#D4FBEA" stroke-width="2.1" stroke-opacity=".96" stroke-dasharray="1.35 98.65" style="--rail-start:-7.7;--rail-end:-107.7"/>
+    <path d="M17 2H843A15 15 0 0 1 858 17V121A15 15 0 0 1 843 136H17A15 15 0 0 1 2 121V17A15 15 0 0 1 17 2Z" pathLength="100" stroke="#9DE7C9" stroke-width="4.2" stroke-opacity=".26" stroke-dasharray="9.4 90.6" style="--rail-start:0;--rail-end:-100"/>
+    <path d="M17 2H843A15 15 0 0 1 858 17V121A15 15 0 0 1 843 136H17A15 15 0 0 1 2 121V17A15 15 0 0 1 17 2Z" pathLength="100" stroke="#9DE7C9" stroke-width="2.9" stroke-opacity=".58" stroke-dasharray="4.4 95.6" style="--rail-start:-5;--rail-end:-105"/>
+    <path d="M17 2H843A15 15 0 0 1 858 17V121A15 15 0 0 1 843 136H17A15 15 0 0 1 2 121V17A15 15 0 0 1 17 2Z" pathLength="100" stroke="#D4FBEA" stroke-width="2.1" stroke-opacity=".96" stroke-dasharray="1.35 98.65" style="--rail-start:-7.7;--rail-end:-107.7"/>
   </g>
-  <path d="M39 33v52" stroke="#A8E8CC" stroke-width="2" stroke-linecap="round"/>
-  <text x="58" y="55" fill="#F0F7F2" font-family="Georgia, Times New Roman, serif" font-size="35">Drone Team Project</text>
-  <text x="60" y="83" fill="#BEDDD1" font-family="Segoe UI, Arial, sans-serif" font-size="20">C · Data structures</text>
-  <g aria-hidden="true">
+  <path d="M36 25v82" stroke="#A8E8CC" stroke-width="1.7" stroke-linecap="round"/>
+  <text x="56" y="47" fill="#F0F7F2" font-family="Georgia, Times New Roman, serif" font-size="33">Drone Team Project</text>
+  <text x="58" y="72" fill="#BEDDD1" font-family="Segoe UI, Arial, sans-serif" font-size="17">C · Data structures</text>
+  <text x="58" y="111" fill="#D5DEE9" font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans CJK KR, Noto Sans KR, Arial, sans-serif" font-size="19">연결 리스트와 스택을 활용한 C 팀 프로젝트입니다.</text>
+  <g aria-hidden="true" transform="translate(0 -5)">
     <path d="M526 59h222" fill="none" stroke="#518374" stroke-opacity=".65" stroke-dasharray="2 4"/>
     <path d="M587 59h22m-4-4 4 4-4 4m50-4h22m-4-4 4 4-4 4" fill="none" stroke="#A8E8CC" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
     <g fill="#16362D" stroke="#72B49F" stroke-width="1.2">
@@ -76,6 +77,8 @@
       <circle cx="562" cy="59" r="5.8" fill="#93E6C5" opacity=".37"/>
       <circle cx="562" cy="59" r="2.6" fill="#E4FFF5"/>
     </g>
+  </g>
+  <g aria-hidden="true" transform="translate(0 10)">
     <path d="M779 35v48" stroke="#497361"/>
     <path d="M802 59h16m-6-6 6 6-6 6" fill="none" stroke="#A8E8CC" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
   </g>

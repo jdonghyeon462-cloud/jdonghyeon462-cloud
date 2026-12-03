@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="194" viewBox="0 0 380 194" role="img" aria-labelledby="title description">
+  <title id="title">Drone Team Project</title>
+  <desc id="description">A C data structures project, illustrated by a linked list. 연결 리스트와 스택을 활용한 C 팀 프로젝트입니다.</desc>
+  <style>
+    .node-pulse {
+      opacity: 0;
+      animation: receive-pulse 4.8s ease-in-out var(--delay, 0s) infinite;
+    }
+    .signal { opacity: 0; animation: move-signal 4.8s linear infinite }
+    @keyframes receive-pulse {
+      0%, 32%, 100% { opacity: 0 }
+      13% { opacity: .82 }
+      22% { opacity: .4 }
+    }
+    @keyframes move-signal {
+      0%, 8% { opacity: 0; transform: translateX(0) }
+      13% { opacity: .94; transform: translateX(0) }
+      47% { opacity: .94; transform: translateX(136px) }
+      57%, 100% { opacity: 0; transform: translateX(136px) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .node-pulse, .signal { animation: none }
+    }
+    .rail-sweep {
+      opacity: 0;
+      animation: rail-glow 10.4s linear var(--rail-phase) infinite;
+    }
+    .rail-sweep path {
+      animation: rail-lap 10.4s linear var(--rail-phase) infinite;
+    }
+    @keyframes rail-glow {
+      0%, 74%, 100% { opacity: 0 }
+      4%, 65% { opacity: 1 }
+    }
+    @keyframes rail-lap {
+      0% { stroke-dashoffset: var(--rail-start) }
+      65%, 100% { stroke-dashoffset: var(--rail-end) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .rail-sweep, .rail-sweep path { animation: none }
+    }
+  </style>
+  <defs>
+    <linearGradient id="pitch" x2="1" y2="0">
+      <stop stop-color="#0A1320"/>
+      <stop offset=".6" stop-color="#101B2A"/>
+      <stop offset="1" stop-color="#152131"/>
+    </linearGradient>
+  </defs>
+  <rect x=".5" y=".5" width="379" height="193" rx="15" fill="url(#pitch)" stroke="#344153"/>
+  <g class="rail-sweep" style="--rail-phase:-5.2s" fill="none" stroke-linecap="round" aria-hidden="true">
+    <path d="M17 2H363A15 15 0 0 1 378 17V177A15 15 0 0 1 363 192H17A15 15 0 0 1 2 177V17A15 15 0 0 1 17 2Z" pathLength="100" stroke="#9DE7C9" stroke-width="4.2" stroke-opacity=".26" stroke-dasharray="9.4 90.6" style="--rail-start:0;--rail-end:-100"/>
+    <path d="M17 2H363A15 15 0 0 1 378 17V177A15 15 0 0 1 363 192H17A15 15 0 0 1 2 177V17A15 15 0 0 1 17 2Z" pathLength="100" stroke="#9DE7C9" stroke-width="2.9" stroke-opacity=".58" stroke-dasharray="4.4 95.6" style="--rail-start:-5;--rail-end:-105"/>
+    <path d="M17 2H363A15 15 0 0 1 378 17V177A15 15 0 0 1 363 192H17A15 15 0 0 1 2 177V17A15 15 0 0 1 17 2Z" pathLength="100" stroke="#D4FBEA" stroke-width="2.1" stroke-opacity=".96" stroke-dasharray="1.35 98.65" style="--rail-start:-7.7;--rail-end:-107.7"/>
+  </g>
+  <path d="M14 22v94" stroke="#A8E8CC" stroke-width="1.7" stroke-linecap="round"/>
+  <text x="26" y="43" fill="#F0F7F2" font-family="Georgia, Times New Roman, serif" font-size="28">Drone Team Project</text>
+  <text x="28" y="66" fill="#BEDDD1" font-family="Segoe UI, Arial, sans-serif" font-size="16">C · Data structures</text>
+  <text x="28" y="91" fill="#DFE7F1" font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans CJK KR, Noto Sans KR, Arial, sans-serif" font-size="16">연결 리스트와 스택을 활용한<tspan x="28" y="114">C 팀 프로젝트입니다.</tspan></text>
+  <path d="M28 127H352" stroke="#314055"/>
+  <g aria-hidden="true">
+    <g transform="translate(63 136) scale(.70) translate(-526 -27)">
+      <path d="M526 59h222" fill="none" stroke="#518374" stroke-opacity=".65" stroke-dasharray="2 4"/>
+      <path d="M587 59h22m-4-4 4 4-4 4m50-4h22m-4-4 4 4-4 4" fill="none" stroke="#A8E8CC" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <g fill="#16362D" stroke="#72B49F" stroke-width="1.2">
+        <rect x="542" y="46" width="45" height="26" rx="5"/>
+        <rect x="610" y="46" width="45" height="26" rx="5"/>
+        <rect x="678" y="46" width="45" height="26" rx="5"/>
+      </g>
+      <path d="M572 47v24m68-24v24m68-24v24" stroke="#72B49F" stroke-opacity=".56"/>
+      <path d="M550 59h13m55 0h13m55 0h13" stroke="#B9EDDB" stroke-width="2" stroke-linecap="round"/>
+      <path d="M579 59h1m67 0h1m67 0h1" stroke="#B9EDDB" stroke-width="2.6" stroke-linecap="round"/>
+      <g fill="#79CCAD" fill-opacity=".19" stroke="#B5F5DD" stroke-width="1.4">
+        <rect class="node-pulse" x="542" y="46" width="45" height="26" rx="5"/>
+        <rect class="node-pulse" x="610" y="46" width="45" height="26" rx="5" style="--delay:.8s"/>
+        <rect class="node-pulse" x="678" y="46" width="45" height="26" rx="5" style="--delay:1.6s"/>
+      </g>
+      <g class="signal">
+        <circle cx="562" cy="59" r="5.8" fill="#93E6C5" opacity=".37"/>
+        <circle cx="562" cy="59" r="2.6" fill="#E4FFF5"/>
+      </g>
+    </g>
+    <g transform="translate(-472 98)">
+      <path d="M779 35v48" stroke="#497361"/>
+      <path d="M802 59h16m-6-6 6 6-6 6" fill="none" stroke="#A8E8CC" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="194" viewBox="0 0 380 194" role="img" aria-labelledby="title description">
+  <title id="title">CPU Scheduling Lab</title>
+  <desc id="description">C11 scheduling algorithms with an illustrative CPU timeline. 세 알고리즘의 대기 시간과 두 SJF 구현의 성능을 비교합니다.</desc>
+  <style>
+    .lane-flare {
+      opacity: 0;
+      animation: lane-highlight 5.6s ease-in-out var(--delay, 0s) infinite;
+    }
+    @keyframes lane-highlight {
+      0%, 26%, 100% { opacity: 0 }
+      9% { opacity: .9 }
+      17% { opacity: .53 }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .lane-flare { animation: none }
+    }
+    .rail-sweep {
+      opacity: 0;
+      animation: rail-glow 10.4s linear var(--rail-phase) infinite;
+    }
+    .rail-sweep path {
+      animation: rail-lap 10.4s linear var(--rail-phase) infinite;
+    }
+    @keyframes rail-glow {
+      0%, 74%, 100% { opacity: 0 }
+      4%, 65% { opacity: 1 }
+    }
+    @keyframes rail-lap {
+      0% { stroke-dashoffset: var(--rail-start) }
+      65%, 100% { stroke-dashoffset: var(--rail-end) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .rail-sweep, .rail-sweep path { animation: none }
+    }
+  </style>
+  <defs>
+    <linearGradient id="pitch" x2="1" y2="0">
+      <stop stop-color="#0A1320"/>
+      <stop offset=".6" stop-color="#101B2A"/>
+      <stop offset="1" stop-color="#152131"/>
+    </linearGradient>
+    <linearGradient id="lane" x2="1" y2="0">
+      <stop stop-color="#A7455B"/>
+      <stop offset="1" stop-color="#FFB0AE"/>
+    </linearGradient>
+  </defs>
+  <rect x=".5" y=".5" width="379" height="193" rx="15" fill="url(#pitch)" stroke="#344153"/>
+  <g class="rail-sweep" style="--rail-phase:0s" fill="none" stroke-linecap="round" aria-hidden="true">
+    <path d="M17 2H363A15 15 0 0 1 378 17V177A15 15 0 0 1 363 192H17A15 15 0 0 1 2 177V17A15 15 0 0 1 17 2Z" pathLength="100" stroke="#FFADB2" stroke-width="4.2" stroke-opacity=".26" stroke-dasharray="9.4 90.6" style="--rail-start:0;--rail-end:-100"/>
+    <path d="M17 2H363A15 15 0 0 1 378 17V177A15 15 0 0 1 363 192H17A15 15 0 0 1 2 177V17A15 15 0 0 1 17 2Z" pathLength="100" stroke="#FFADB2" stroke-width="2.9" stroke-opacity=".58" stroke-dasharray="4.4 95.6" style="--rail-start:-5;--rail-end:-105"/>
+    <path d="M17 2H363A15 15 0 0 1 378 17V177A15 15 0 0 1 363 192H17A15 15 0 0 1 2 177V17A15 15 0 0 1 17 2Z" pathLength="100" stroke="#FFD6D5" stroke-width="2.1" stroke-opacity=".96" stroke-dasharray="1.35 98.65" style="--rail-start:-7.7;--rail-end:-107.7"/>
+  </g>
+  <path d="M14 22v94" stroke="#FB9298" stroke-width="1.7" stroke-linecap="round"/>
+  <text x="26" y="43" fill="#FFF3F1" font-family="Georgia, Times New Roman, serif" font-size="28">CPU Scheduling Lab</text>
+  <text x="28" y="66" fill="#D5BDC6" font-family="Segoe UI, Arial, sans-serif" font-size="16">C11 · Scheduling algorithms</text>
+  <text x="28" y="91" fill="#DFE7F1" font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans CJK KR, Noto Sans KR, Arial, sans-serif" font-size="16">세 알고리즘의 대기 시간과<tspan x="28" y="114">두 SJF 구현의 성능을 비교합니다.</tspan></text>
+  <path d="M28 127H352" stroke="#314055"/>
+  <g aria-hidden="true">
+    <g transform="translate(63 136) scale(.70) translate(-526 -27)">
+      <path d="M534 35H736M534 59H736M534 83H736" fill="none" stroke="#614354" stroke-width="1"/>
+      <path d="M549 27V91M583 27V91M618 27V91M653 27V91M687 27V91M722 27V91" fill="none" stroke="#614354" stroke-dasharray="2 4" opacity=".72"/>
+      <g>
+        <rect x="539" y="30" width="59" height="10" rx="4" fill="url(#lane)"/>
+        <rect x="668" y="30" width="48" height="10" rx="4" fill="#FB9298"/>
+        <rect x="600" y="54" width="43" height="10" rx="4" fill="#B8677E"/>
+        <rect x="718" y="54" width="19" height="10" rx="4" fill="#B8677E"/>
+        <rect x="645" y="78" width="21" height="10" rx="4" fill="#E28DA0"/>
+      </g>
+      <g fill="#FFE1DD">
+        <rect class="lane-flare" x="539" y="30" width="59" height="10" rx="4"/>
+        <rect class="lane-flare" x="600" y="54" width="43" height="10" rx="4" style="--delay:.58s"/>
+        <rect class="lane-flare" x="645" y="78" width="21" height="10" rx="4" style="--delay:1.12s"/>
+        <rect class="lane-flare" x="668" y="30" width="48" height="10" rx="4" style="--delay:1.67s"/>
+        <rect class="lane-flare" x="718" y="54" width="19" height="10" rx="4" style="--delay:2.21s"/>
+      </g>
+    </g>
+    <g transform="translate(-472 98)">
+      <path d="M779 35v48" stroke="#6B4A5D"/>
+      <path d="M802 59h16m-6-6 6 6-6 6" fill="none" stroke="#FFB0AE" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>
